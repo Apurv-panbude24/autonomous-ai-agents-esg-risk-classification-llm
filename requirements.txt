@@ -1,0 +1,8 @@
+kafka-python
+python-dotenv
+pinecone-client
+requests
+beautifulsoup4
+pandas
+numpy
+jupyter
